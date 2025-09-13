@@ -1,0 +1,14 @@
+
+.gitattributes text eol=lf
+
+# Все текстовые файлы конвертировать автоматически
+* text=auto
+
+# JSON файлы всегда с LF в репозитории
+*.json text
+
+# JS, CSS, HTML, Markdown — тоже всегда LF в репозитории
+*.js text
+*.css text
+*.html text
+*.md text
